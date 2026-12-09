@@ -585,7 +585,7 @@ body.is-state-hidden .js-scroll-header {
 }
 
 /* header logo for svg */
-svg.pg-icon__logo {
+.pg-icon img {
     padding: 5px 0;
     height: 100%;
     width: auto;
@@ -594,7 +594,7 @@ svg.pg-icon__logo {
 }
 
 @media (min-width: 1025px) {
-    svg.pg-icon__logo {
+    .pg-icon img {
         padding: 8px 0;
     }
 }
@@ -606,7 +606,7 @@ svg.pg-icon__logo {
     height: 100%;
 }
 
-.pg-header .pg-icon svg {
+.pg-header .pg-icon img {
     margin: 0 auto;
 }
 
